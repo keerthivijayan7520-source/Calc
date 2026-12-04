@@ -25,6 +25,7 @@ Validate the HTML and CSS code.
 Publish the website in Localhost.
 
 ## PROGRAM :
+```
 index.html
 
 <!DOCTYPE html>
@@ -475,7 +476,7 @@ document.addEventListener("keydown", function(event) {
         clearDisplay();
     }
 });
-
+```
 
 ## OUTPUT:
 ![alt text](image.png)
